@@ -1,0 +1,19 @@
+{
+  "name": "@ai-native-solutions/fall-raas-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HTTP API proxy for fall-raas · fall-raas · Research-as-a-Service · 5-angle fan-out · 3-vote adversarial · cited synthesis · prime 397",
+  "main": "./server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {},
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/fall-raas-api.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
